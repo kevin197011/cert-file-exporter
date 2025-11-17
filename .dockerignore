@@ -1,0 +1,45 @@
+# Git
+.git
+.gitignore
+
+# Build artifacts
+cert-file-exporter
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+*.md
+!README.md
+
+# Helm charts (not needed in Docker image)
+helm/
+
+# Docker files (not needed in image)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# CI/CD
+.github
+.gitlab-ci.yml
+
+# Test files
+*_test.go
+test/
+
+# Rake files
+Rakefile
+push.rb
+

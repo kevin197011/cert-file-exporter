@@ -1,0 +1,23 @@
+# Copyright (c) 2025 kk
+#
+# This software is released under the MIT License.
+# https://opensource.org/licenses/MIT
+
+apiVersion: v2
+name: cert-file-exporter
+description: A Helm chart for SSL certificate expiry monitoring Prometheus exporter
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - ssl
+  - certificate
+  - monitoring
+  - prometheus
+  - exporter
+maintainers:
+  - name: kk
+home: https://github.com/your-org/cert-file-exporter
+sources:
+  - https://github.com/your-org/cert-file-exporter
+

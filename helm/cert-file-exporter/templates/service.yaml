@@ -1,0 +1,22 @@
+{{/*
+Copyright (c) 2025 kk
+
+This software is released under the MIT License.
+https://opensource.org/licenses/MIT
+*/}}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "cert-file-exporter.fullname" . }}
+  labels:
+    {{- include "cert-file-exporter.labels" . | nindent 4 }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: {{ .Values.service.port }}
+      targetPort: http
+      protocol: TCP
+      name: http
+  selector:
+    {{- include "cert-file-exporter.selectorLabels" . | nindent 4 }}
+
